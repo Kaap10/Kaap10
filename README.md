@@ -2,23 +2,24 @@
 I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS** (150+ Merged PRs).
 
 - **Committer** · [Apache Magpie](https://github.com/apache/magpie)
+- **Maintainer** · [PicadoLabs](https://github.com/picadolabs)
 - **Collaborator** · [dynavec](https://github.com/codeforstartups/dynavec) · [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
-- **Core-Contributor** · [Microsoft PyRIT](https://github.com/microsoft/PyRIT) · [Google PyTorch](https://github.com/google-pytorch/torch_tpu)  
+- **Contributor** ·  [Microsoft PyRIT](https://github.com/microsoft/PyRIT) · [Google PyTorch](https://github.com/google-pytorch/torch_tpu)  
 
 ---
 ### > Building [PicadoLabs](https://picadolabs.me) 
-*(7k+ downloads, 42+ contributors)*
+*(7.4k+ downloads, 42+ contributors)*
 | System | Focus | Downloads | Contributors | Issues |
 | :--- | :--- | :---: | :---: | :---: |
-| [**ai-model-router**](https://github.com/PicadoLabs/ai-model-router) | Cost-aware LLM routing & RL gateway | `4k+` | `12+` | [Contribute now](https://github.com/PicadoLabs/ai-model-router/issues) |
-| [**build-with-ai**](https://github.com/PicadoLabs/build-with-ai) | Zero-API deterministic SDLC CLI | `1.4k+` | `29+` | [Contribute now](https://github.com/PicadoLabs/build-with-ai/issues) |
+| [**ai-model-router**](https://github.com/PicadoLabs/ai-model-router) | Cost-aware LLM routing & RL gateway | `4k+` | `13+` | [Contribute now](https://github.com/PicadoLabs/ai-model-router/issues) |
+| [**build-with-ai**](https://github.com/PicadoLabs/build-with-ai) | Zero-API deterministic SDLC CLI | `1.5k+` | `30+` | [Contribute now](https://github.com/PicadoLabs/build-with-ai/issues) |
 | [**terminal-agent**](https://github.com/PicadoLabs/terminal-agent) | Verify-first sandboxed coding agent | `1.1k+` | `3+` | [Contribute now](https://github.com/PicadoLabs/terminal-agent/issues) |
-| [**agent-bench**](https://github.com/PicadoLabs/agent-bench) | Multi-turn coding agent eval suite | `550+` | `4+` | [Contribute now](https://github.com/PicadoLabs/agent-bench/issues) |
+| [**agent-bench**](https://github.com/PicadoLabs/agent-bench) | Multi-turn coding agent eval suite | `830+` | `4+` | [Contribute now](https://github.com/PicadoLabs/agent-bench/issues) |
 
 ---
 ### > *Open Source Contributions*
 <details>
-<summary><img src="https://github.com/apache.png?size=40" width="18" height="18" alt="Apache" /> <b>Apache Magpie</b> (52 Merged PRs, 13 Issues)</summary>
+<summary><img src="https://github.com/apache.png?size=40" width="18" height="18" alt="Apache" /> <b>Apache Magpie</b> (58 Merged PRs, 16 Issues)</summary>
 
 <br>
 
@@ -37,9 +38,10 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 | **Setup Doctor Probe Memory Caching** | Held diagnostic doctor probe 3 and 5 outputs in memory with regression tests to prevent repeated subprocess re-probing | [#1776](https://github.com/apache/magpie/pull/1776) (closes [#1775](https://github.com/apache/magpie/issues/1775)) |
 | **LLM Token Optimization** | Reduced skill body tokens by ~20% and cut always-on system prompt frontmatter by ~50% (~350 tokens/turn saved) across contributor growth skills | [#1487](https://github.com/apache/magpie/pull/1487), [#1489](https://github.com/apache/magpie/pull/1489), [#1481](https://github.com/apache/magpie/pull/1481), [#1482](https://github.com/apache/magpie/pull/1482), [#1483](https://github.com/apache/magpie/pull/1483) |
 | **PR Management, Pairing & Review UI** | Built side-by-side multi-agent review comparison pane (`pairing` skill wiring & file IPC), live session feeds, review findings data model parser, findings pane curation hooks, and issue duplicate-picker mod | [#2323](https://github.com/apache/magpie/pull/2323), [#2274](https://github.com/apache/magpie/pull/2274), [#2076](https://github.com/apache/magpie/pull/2076), [#2005](https://github.com/apache/magpie/pull/2005), [#1992](https://github.com/apache/magpie/pull/1992), [#1954](https://github.com/apache/magpie/pull/1954), [#1920](https://github.com/apache/magpie/pull/1920) |
-| **Live Progress Bands & Telemetry Mods** | Engineered live token-cost & context meter band, commit attribution mod for Claude Code, and sweep progress/vote-tally bands for issue sweeps, PR triage sweeps, and active release voting | [#2272](https://github.com/apache/magpie/pull/2272), [#2237](https://github.com/apache/magpie/pull/2237), [#2234](https://github.com/apache/magpie/pull/2234), [#2221](https://github.com/apache/magpie/pull/2221), [#2216](https://github.com/apache/magpie/pull/2216) |
-| **Release Management Live Checklist Pane** | Engineered `verify-rc` live checklist pane mod scaffolding, tool-call feed, and skill integration for release candidate verification | [#2013](https://github.com/apache/magpie/pull/2013) (closes [#2006](https://github.com/apache/magpie/issues/2006)), [#2007](https://github.com/apache/magpie/pull/2007) |
-| **Sandbox, Security & Hook Hardening** | Hardened `security-model-verify` (`model_pr.py` dry-run & workdir path validation), split `isolated.configured()` into `installed()` and `sandbox_active()`, aligned MCP permission audits, and added `step-hook-manager-shim` eval suite | [#2152](https://github.com/apache/magpie/pull/2152), [#2146](https://github.com/apache/magpie/pull/2146), [#2022](https://github.com/apache/magpie/pull/2022), [#1892](https://github.com/apache/magpie/pull/1892), [#1838](https://github.com/apache/magpie/pull/1838) |
+| **Local Security Triage Queue Pane** | Built local-only `/magpie-security-queue` interactive side pane mod for triaging security advisories with path confinement and fail-closed `syncError` footer suppression | [#2295](https://github.com/apache/magpie/pull/2295), [#2398](https://github.com/apache/magpie/pull/2398) |
+| **Live Progress Bands & Telemetry Mods** | Engineered live token-cost & context meter band, commit attribution mod for Claude Code, local contributor activity sweep pane, and sweep progress/vote-tally bands for issue sweeps, PR triage sweeps, and active release voting | [#2399](https://github.com/apache/magpie/pull/2399), [#2272](https://github.com/apache/magpie/pull/2272), [#2237](https://github.com/apache/magpie/pull/2237), [#2234](https://github.com/apache/magpie/pull/2234), [#2221](https://github.com/apache/magpie/pull/2221), [#2216](https://github.com/apache/magpie/pull/2216) |
+| **Release Management Live Checklist Pane** | Engineered `verify-rc` live checklist pane mod scaffolding, tool-call feed, skill integration, and attestation test fixes for release candidate verification | [#2534](https://github.com/apache/magpie/pull/2534), [#2013](https://github.com/apache/magpie/pull/2013) (closes [#2006](https://github.com/apache/magpie/issues/2006)), [#2007](https://github.com/apache/magpie/pull/2007) |
+| **Sandbox, Security & Hook Hardening** | Hardened `security-model-verify` (`model_pr.py` dry-run & workdir path validation), split `isolated.configured()` into `installed()` and `sandbox_active()`, aligned MCP permission audits, cleaned up `agent-isolation`/`jira` tools, and added `step-hook-manager-shim` eval suite | [#2458](https://github.com/apache/magpie/pull/2458), [#2152](https://github.com/apache/magpie/pull/2152), [#2146](https://github.com/apache/magpie/pull/2146), [#2022](https://github.com/apache/magpie/pull/2022), [#1892](https://github.com/apache/magpie/pull/1892), [#1838](https://github.com/apache/magpie/pull/1838) |
 | **CI Head Verification & Cross-Platform Tooling** | Verified PR head commit CI status check rollups with secondary confirmation, normalized Windows POSIX workspace paths, and refined family-plugin checkout tests | [#2072](https://github.com/apache/magpie/pull/2072), [#2061](https://github.com/apache/magpie/pull/2061), [#2104](https://github.com/apache/magpie/pull/2104), [#2313](https://github.com/apache/magpie/pull/2313), [#1856](https://github.com/apache/magpie/pull/1856) |
 | **Code Review & Quality Assurance** | Conducted architectural and security code reviews on Discourse bridge transport security boundaries ([#1755](https://github.com/apache/magpie/pull/1755)), triage staleness prompt fixes ([#1753](https://github.com/apache/magpie/pull/1753)), transient retry backoff ([#1752](https://github.com/apache/magpie/pull/1752)), Bitbucket approval writes ([#1746](https://github.com/apache/magpie/pull/1746)), CI workspace test failure enforcement ([#1807](https://github.com/apache/magpie/pull/1807)), and local archive read boundaries ([#1811](https://github.com/apache/magpie/pull/1811)) | [#1755](https://github.com/apache/magpie/pull/1755), [#1753](https://github.com/apache/magpie/pull/1753), [#1752](https://github.com/apache/magpie/pull/1752), [#1746](https://github.com/apache/magpie/pull/1746), [#1807](https://github.com/apache/magpie/pull/1807), [#1811](https://github.com/apache/magpie/pull/1811), [#1701](https://github.com/apache/magpie/pull/1701), [#1673](https://github.com/apache/magpie/pull/1673) |
 | **First-Run Setup Guides & CLI Robustness** | Added welcome onboarding guides for contributor-growth and utilities families, and fixed non-interactive TTY crashes in Vulnogram setup | [#1702](https://github.com/apache/magpie/pull/1702), [#1669](https://github.com/apache/magpie/pull/1669), [#1742](https://github.com/apache/magpie/pull/1742) |
@@ -47,7 +49,7 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 </details>
 
 <details>
-<summary><img src="https://github.com/microsoft.png?size=40" width="18" height="18" alt="Microsoft" /> <b>Microsoft PyRIT</b> (34 Merged PRs, 24 Issues)</summary>
+<summary><img src="https://github.com/microsoft.png?size=40" width="18" height="18" alt="Microsoft" /> <b>Microsoft PyRIT</b> (35 Merged PRs, 24 Issues)</summary>
 
 <br>
 
@@ -70,7 +72,7 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 | **Attack Technique Factory** | Extracted dynamic reflection and cached parameter discovery in `MatrixAtomicAttackBuilder` and technique resolution | [#2879](https://github.com/microsoft/PyRIT/pull/2879), [#2795](https://github.com/microsoft/PyRIT/pull/2795) (closes [#2869](https://github.com/microsoft/PyRIT/issues/2869)) |
 | **Multi-Process CI Test Isolation** | Resolved MOSSBench and VLSU SQLite memory collisions in CI by enforcing isolated in-memory fixtures | [#2781](https://github.com/microsoft/PyRIT/pull/2781) (fixes [#2775](https://github.com/microsoft/PyRIT/issues/2775)) |
 | **Image Converter CMYK Fix & Validation** | Handled CMYK color mode conversion in `BaseImageToImageConverter` when output format is PNG, added eager n-gram size validation, and disallowed empty split separators | [#3258](https://github.com/microsoft/PyRIT/pull/3258), [#2911](https://github.com/microsoft/PyRIT/pull/2911), [#2912](https://github.com/microsoft/PyRIT/pull/2912) |
-| **Frontend Type Safety** | Adopted `noUncheckedIndexedAccess` and `exactOptionalPropertyTypes` in frontend configuration | [#4421](https://github.com/microsoft/PyRIT/pull/4421), [#3982](https://github.com/microsoft/PyRIT/pull/3982) (fixes [#3729](https://github.com/microsoft/PyRIT/issues/3729)) |
+| **Frontend Type Safety** | Adopted `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, and type-aware ESLint promise-safety rules in frontend configuration | [#4656](https://github.com/microsoft/PyRIT/pull/4656), [#4421](https://github.com/microsoft/PyRIT/pull/4421), [#3982](https://github.com/microsoft/PyRIT/pull/3982) (fixes [#3729](https://github.com/microsoft/PyRIT/issues/3729)) |
 
 </details>
 
