@@ -1,10 +1,9 @@
 ### > Hi, I'm Vardhman
 I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS** (150+ Merged PRs).
 
-- **Committer** · [Apache Magpie](https://github.com/apache/magpie)
-- **Maintainer** · [PicadoLabs](https://github.com/picadolabs)
-- **Collaborator** · [dynavec](https://github.com/codeforstartups/dynavec) · [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
-- **Contributor** ·  [Microsoft PyRIT](https://github.com/microsoft/PyRIT) · [Google PyTorch](https://github.com/google-pytorch/torch_tpu)  
+- **Maintainer** / **Committer** · [Apache Magpie](https://github.com/apache/magpie), [PicadoLabs](https://github.com/picadolabs)
+- **Collaborator** · [dynavec](https://github.com/codeforstartups/dynavec), [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
+- **Contributor** ·  [Microsoft PyRIT](https://github.com/microsoft/PyRIT), [Google PyTorch](https://github.com/google-pytorch/torch_tpu) etc.
 
 ---
 ### > Building [PicadoLabs](https://picadolabs.me) 
