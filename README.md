@@ -1,9 +1,9 @@
 ### > Hi, I'm Vardhman
 I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS** (150+ Merged PRs).
 
-- **Committer** · [Apache Magpie](https://github.com/apache/magpie)
-- **Collaborator** · [dynavec](https://github.com/codeforstartups/dynavec) · [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)
-- **Contributor** · [Microsoft PyRIT](https://github.com/microsoft/PyRIT) · [Google PyTorch](https://github.com/google-pytorch/torch_tpu) · [vLLM Semantic Router](https://github.com/vllm-project/semantic-router)
+> [Portfolio](https://kaap10.github.io/portfolio)  > [Projects](https://kaap10.github.io/projects)  > [Technical Blogs](https://kap10.hashnode.dev/)  > [E-mail](mailto:vardhmangupta2004@gmail.com)
+
+</div>
 
 ---
 ### > Building [PicadoLabs](https://picadolabs.me) 
@@ -16,7 +16,7 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 | [**agent-bench**](https://github.com/PicadoLabs/agent-bench) | Multi-turn coding agent eval suite | `830+` | `4+` | [Contribute now](https://github.com/PicadoLabs/agent-bench/issues) |
 
 ---
-### > *Open Source Contributions*
+### > *[Open Source](https://kaap10.github.io/opensource) Contributions*
 <details>
 <summary><img src="https://github.com/apache.png?size=40" width="18" height="18" alt="Apache" /> <b>Apache Magpie</b> (64 Merged PRs, 21 Issues)</summary>
 
@@ -290,17 +290,4 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 </details>
 </details>
 
----
-
-<div align="center">
-
-### > Connect with me
-
-[![X](https://img.shields.io/badge/X-@Kap10x-18181b?style=flat-square&logo=x&logoColor=white)](https://x.com/Kap10x)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vardhman_Gupta-18181b?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/vardhman-gupta)
-[![Portfolio](https://img.shields.io/badge/Portfolio-kaap10.github.io-18181b?style=flat-square&logo=vercel&logoColor=white)](https://kaap10.github.io/portfolio)
-[![Blog](https://img.shields.io/badge/Blogs-Hashnode-18181b?style=flat-square&logo=hashnode&logoColor=white)](https://kap10.hashnode.dev/)
-[![Email](https://img.shields.io/badge/Email-Contact-18181b?style=flat-square&logo=gmail&logoColor=white)](mailto:vardhmangupta2004@gmail.com)
-
-</div>
 
