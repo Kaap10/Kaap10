@@ -1,7 +1,7 @@
 ### > Hi, I'm Vardhman
 I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS** (150+ Merged PRs).
 
-> [Portfolio](https://kaap10.github.io/portfolio)  > [Projects](https://kaap10.github.io/projects)  > [Technical Blogs](https://kap10.hashnode.dev/)  > [E-mail](mailto:vardhmangupta2004@gmail.com)
+[Portfolio](https://kaap10.github.io/portfolio)  > [Projects](https://kaap10.github.io/projects)  > [Technical Blogs](https://kap10.hashnode.dev/)  > [E-mail](mailto:vardhmangupta2004@gmail.com)
 
 </div>
 
