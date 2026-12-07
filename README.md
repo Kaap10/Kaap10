@@ -5,8 +5,10 @@ I build **AI agents** and **developer tools**, work on **LLM security** and acti
 [![Open Source](https://img.shields.io/badge/Open_Source-18181b?style=flat&logo=github&logoColor=white)](https://kaap10.github.io/opensource)
 [![Projects](https://img.shields.io/badge/Projects-18181b?style=flat&logo=rocket&logoColor=61DAFB)](https://kaap10.github.io/projects)
 [![Technical Blogs](https://img.shields.io/badge/Technical_Blogs-18181b?style=flat&logo=hashnode&logoColor=2962FF)](https://kap10.hashnode.dev/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18181b?style=flat&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vardhman-gupta/)
+[![X](https://img.shields.io/badge/X-18181b?style=flat&logo=x&logoColor=white)](https://x.com/Kap10x)
+[![LeetCode](https://img.shields.io/badge/LeetCode-18181b?style=flat&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Kap10/)
 [![E-mail](https://img.shields.io/badge/E--mail-18181b?style=flat&logo=gmail&logoColor=EA4335)](mailto:vardhmangupta2004@gmail.com)
-</div>
 
 ---
 ### > Building [PicadoLabs](https://picadolabs.me) 
