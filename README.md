@@ -1,5 +1,9 @@
 #### > Hi, I'm Vardhman
-I build **AI agents** and **developer tools**, work on **LLM security** and actively contribute to **OSS**.
+I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS**.
+
+- **Committer** · [Apache Magpie](https://github.com/apache/magpie) *(90+ Merged PRs)*
+- **Maintainer** · [dynavec](https://github.com/codeforstartups/dynavec) *(22+ Merged PRs)* · [sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory) *(Shipped MCP server)*
+- **Core-Contributor** · [Microsoft PyRIT](https://github.com/microsoft/PyRIT) *(40+ Merged PRs)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-18181b?style=flat&logo=vercel&logoColor=white)](https://kaap10.github.io/portfolio)
 [![Open Source](https://img.shields.io/badge/Open_Source-18181b?style=flat&logo=github&logoColor=white)](https://kaap10.github.io/opensource)
@@ -11,17 +15,20 @@ I build **AI agents** and **developer tools**, work on **LLM security** and acti
 [![E-mail](https://img.shields.io/badge/E--mail-18181b?style=flat&logo=gmail&logoColor=EA4335)](mailto:vardhmangupta2004@gmail.com)
 
 ---
-#### > Building [PicadoLabs](https://picadolabs.me) 
-(7.2k+ downloads, 42+ contributors)
+
+#### > Building [PicadoLabs](https://picadolabs.me)
+*(7.8k+ downloads, 47+ contributors)*
+
 | System | Focus | Downloads | Contributors | Issues |
 | :--- | :--- | :---: | :---: | :---: |
-| [**ai-model-router**](https://github.com/PicadoLabs/ai-model-router) | Cost-aware LLM routing & RL gateway | `4k+` | `13+` | [Contribute now](https://github.com/PicadoLabs/ai-model-router/issues) |
-| [**build-with-ai**](https://github.com/PicadoLabs/build-with-ai) | Zero-API deterministic SDLC CLI | `1.5k+` | `30+` | [Contribute now](https://github.com/PicadoLabs/build-with-ai/issues) |
+| [**ai-model-router**](https://github.com/PicadoLabs/ai-model-router) | Cost-aware LLM routing & RL gateway | `4.3k+` | `14+` | [Contribute now](https://github.com/PicadoLabs/ai-model-router/issues) |
+| [**build-with-ai**](https://github.com/PicadoLabs/build-with-ai) | Zero-API deterministic SDLC CLI | `1.5k+` | `31+` | [Contribute now](https://github.com/PicadoLabs/build-with-ai/issues) |
 | [**terminal-agent**](https://github.com/PicadoLabs/terminal-agent) | Verify-first sandboxed coding agent | `1.1k+` | `3+` | [Contribute now](https://github.com/PicadoLabs/terminal-agent/issues) |
-| [**agent-bench**](https://github.com/PicadoLabs/agent-bench) | Multi-turn coding agent eval suite | `830+` | `4+` | [Contribute now](https://github.com/PicadoLabs/agent-bench/issues) |
+| [**agent-bench**](https://github.com/PicadoLabs/agent-bench) | Multi-turn coding agent eval suite | `830+` | `5+` | [Contribute now](https://github.com/PicadoLabs/agent-bench/issues) |
+
 ---
 
-#### > **Tech Stack**
+#### > Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-18181b?style=flat&logo=python&logoColor=3776AB)
 ![C++](https://img.shields.io/badge/C++-18181b?style=flat&logo=cplusplus&logoColor=00599C)
@@ -41,4 +48,3 @@ I build **AI agents** and **developer tools**, work on **LLM security** and acti
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-18181b?style=flat&logo=githubactions&logoColor=2088FF)
 ![Claude](https://img.shields.io/badge/Claude-18181b?style=flat&logo=anthropic&logoColor=D97757)
 ![Linux](https://img.shields.io/badge/Linux-18181b?style=flat&logo=linux&logoColor=FCC624)
-
