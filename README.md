@@ -1,9 +1,10 @@
 ### > Hi, I'm Vardhman
-I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to **OSS**.
+I build **AI agents** and **developer tools**, work on **LLM security**, and actively contribute to [**OSS**](https://gist.github.com/Kaap10/0dabeee582b48fc230dc7e543edb11af).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-18181b?style=flat&logo=vercel&logoColor=white)](https://kaap10.github.io/portfolio)
 [![Open Source](https://img.shields.io/badge/Open_Source-18181b?style=flat&logo=github&logoColor=white)](https://kaap10.github.io/opensource)
 [![Projects](https://img.shields.io/badge/Projects-18181b?style=flat&logo=rocket&logoColor=61DAFB)](https://kaap10.github.io/projects)
+[![Website](https://img.shields.io/badge/picadolabs.me-8A2BE2)](https://picadolabs.me)
 [![Technical Blogs](https://img.shields.io/badge/Technical_Blogs-18181b?style=flat&logo=hashnode&logoColor=2962FF)](https://kap10.hashnode.dev/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-18181b?style=flat&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/vardhman-gupta/)
 [![X](https://img.shields.io/badge/X-18181b?style=flat&logo=x&logoColor=white)](https://x.com/Kap10x)
@@ -11,7 +12,7 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 [![E-mail](https://img.shields.io/badge/E--mail-18181b?style=flat&logo=gmail&logoColor=EA4335)](mailto:vardhmangupta2004@gmail.com)
 
 ---
-### > Building [PicadoLabs](https://picadolabs.me) 
+### > Building [PicadoLabs](https://github.com/PicadoLabs) 
 *(8.1k+ downloads, 57+ contributors)*
 | System | Focus | Issues |
 | :--- | :--- | :---: |
