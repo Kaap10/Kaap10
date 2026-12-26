@@ -13,7 +13,7 @@ I build **AI agents** and **developer tools**, work on **LLM security**, and act
 ---
 ### > Building [PicadoLabs](https://github.com/PicadoLabs) 
 ![Downloads](https://img.shields.io/badge/Downloads-8.1k+-18181b?style=flat&logo=pypi&logoColor=3776AB&labelColor=18181b&color=27272a)
-![Contributors](https://img.shields.io/badge/Contributors-57+-18181b?style=flat&logo=github&logoColor=white&labelColor=18181b&color=27272a)
+![Contributors](https://img.shields.io/badge/Contributors-76+-18181b?style=flat&logo=github&logoColor=white&labelColor=18181b&color=27272a)
 [![picadolabs.me](https://img.shields.io/badge/picadolabs.me-18181b?style=flat&logo=safari&logoColor=white)](https://picadolabs.me)
 | System | Focus | Issues |
 | :--- | :--- | :---: |
